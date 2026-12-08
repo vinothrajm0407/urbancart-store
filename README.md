@@ -43,3 +43,31 @@ The site has **31 different problems** on purpose (WCAG 2.0, 2.1 and 2.2 Level A
 | 29 | `target-size` | serious | All touch targets must be 24px large, or leave sufficient space | index.html, login.html |
 | 30 | `td-headers-attr` | serious | Table cell headers attributes must refer to other <th> elements in the same table | checkout.html |
 | 31 | `meta-viewport` | moderate | Zooming and scaling must not be disabled | login.html |
+
+## Keyboard and screen reader problems
+
+These are found three ways:
+- **Scan:** the automated WCAG scan.
+- **Assistive Testing:** the tool's keyboard, page structure and forms checks.
+- **Manual:** only a person using a keyboard or screen reader notices them. Automated tools can't catch these, which is why manual testing still matters.
+
+| # | Type | Found by | Problem | Page |
+|---|------|----------|---------|------|
+| K1 | Keyboard | Assistive Testing | Focus outline removed (`*:focus { outline: none }`), so keyboard users can't see where they are | All pages |
+| K2 | Keyboard | Manual | "+ Add to bag" is a `<div onclick>`: it can't be reached or used with the keyboard | index.html |
+| K3 | Keyboard | Manual | "Shop by category" menu opens only on mouse hover | index.html |
+| K4 | Keyboard | Manual | Search box has `tabindex="3"`, so Tab jumps there out of order | index.html |
+| K5 | Keyboard | Manual | Size guide dialog traps focus: no close button and Escape doesn't work | product.html |
+| K6 | Keyboard | Scan | Reviews box scrolls but can't get keyboard focus (`scrollable-region-focusable`) | product.html |
+| K7 | Keyboard | Manual | No "Skip to main content" link | All pages |
+| S1 | Screen reader | Assistive Testing | No landmarks (header/main/footer are plain `<div>`s) | product.html |
+| S2 | Screen reader | Assistive Testing | Heading levels skip (no `<h1>` on home; `<h2>` jumps to `<h4>` in cart) | index.html, cart.html |
+| S3 | Screen reader | Assistive Testing | Payment method radios aren't grouped in a `<fieldset>` with a `<legend>` | checkout.html |
+| S4 | Screen reader | Assistive Testing | Promo code field is labelled only by its placeholder | checkout.html |
+| S5 | Screen reader | Scan | Invalid language code `lang="english-uk"` (`valid-lang`) | product.html |
+| S6 | Screen reader | Manual | "Added to your bag" message is never announced (no `role="status"`) | index.html |
+| S7 | Screen reader | Manual | Links just say "Click here" | index.html |
+| S8 | Screen reader | Manual | Product image alt text is a file name (`IMG_4821_sneaker_final.svg`) | product.html |
+| S9 | Screen reader | Manual | Price is hidden from screen readers (`aria-hidden="true"`) | product.html |
+| S10 | Screen reader | Manual | Order total uses `aria-label` on a plain `<div>`, which screen readers ignore | cart.html |
+| S11 | Screen reader | Manual | Checkout errors are shown only as a red border and are never announced | checkout.html |

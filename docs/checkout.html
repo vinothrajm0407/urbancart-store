@@ -38,6 +38,13 @@
         <label for="cvc">Security code (CVC)</label>
         <input id="cvc" name="cc-csc" inputmode="numeric" autocomplete="cvc-code">
 
+        <p>Payment method</p>
+        <input type="radio" id="pay-card" name="pay" checked> <label for="pay-card">Card</label>
+        <input type="radio" id="pay-paypal" name="pay"> <label for="pay-paypal">PayPal</label>
+        <input type="radio" id="pay-klarna" name="pay"> <label for="pay-klarna">Klarna</label>
+
+        <input type="text" name="promo" placeholder="Promo code">
+
         <input type="submit" class="btn" value="">
         <p><button class="btn muted-btn" type="button">Pay later with Klarna</button></p>
       </form>
@@ -55,5 +62,17 @@
   </main>
 
   <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+  <script>
+    // Validation: marks empty fields red. Nothing is announced and no message explains the error.
+    document.querySelector('form').addEventListener('submit', function (e) {
+      var bad = false;
+      this.querySelectorAll('input[name="cc-name"], input[name="cc-number"], input[name="cc-csc"]').forEach(function (f) {
+        var empty = !f.value.trim();
+        f.classList.toggle('field-error', empty);
+        bad = bad || empty;
+      });
+      if (bad) e.preventDefault();
+    });
+  </script>
 </body>
 </html>

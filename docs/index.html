@@ -13,7 +13,7 @@
       UrbanCart
     </a>
     <form class="search" action="index.html">
-      <input type="search" name="q" aria-label="Search products" placeholder="Search for shoes, watches, bags…">
+      <input type="search" name="q" aria-label="Search products" placeholder="Search for shoes, watches, bags…" tabindex="3">
     </form>
     <nav class="icons">
       <a href="login.html">Sign in</a>
@@ -22,6 +22,13 @@
   </header>
 
   <ul class="cats">
+    <li class="mega"><span>Shop by category ▾</span>
+      <div class="mega-menu">
+        <a href="index.html#shoes">Shoes</a><br>
+        <a href="index.html#watches">Watches</a><br>
+        <a href="index.html#bags">Bags</a>
+      </div>
+    </li>
     <li><a href="index.html#men">Men</a></li>
     <li><a href="index.html#women">Women</a></li>
     <div class="sale-tag"><a href="index.html#sale">Sale</a></div>
@@ -40,11 +47,15 @@
         <a href="product.html"><img src="img/sneaker.svg"></a>
         <h3>Street Runner Sneakers</h3>
         <p class="price">$79.00 <span class="old">$119.00</span></p>
+        <div class="quick" onclick="addToBag()">+ Add to bag</div>
+        <a href="product.html">Click here</a>
       </div>
       <div class="card">
         <a href="product.html"><img src="img/watch.svg" alt="Gold analog wristwatch with black strap"></a>
         <h3>Classic Gold Watch</h3>
         <p class="price">$149.00</p>
+        <div class="quick" onclick="addToBag()">+ Add to bag</div>
+        <a href="product.html">Click here</a>
       </div>
       <div class="card">
         <a href="product.html"><img src="img/headphones.svg" alt="Purple over-ear headphones"></a>
@@ -70,6 +81,15 @@
   <div class="newsletter" aria-hidden="true">
     Get 10% off your first order. <a href="login.html">Join now</a>
   </div>
+
+  <div class="toast" id="toast">Added to your bag</div>
+  <script>
+    function addToBag() {
+      var t = document.getElementById('toast');
+      t.style.display = 'block';
+      setTimeout(function () { t.style.display = 'none'; }, 2500);
+    }
+  </script>
 
   <footer>
     © 2026 UrbanCart Ltd · <a href="index.html">Privacy</a> · <a href="index.html">Returns</a> · <a href="index.html">Contact</a>

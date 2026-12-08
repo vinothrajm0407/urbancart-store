@@ -6,26 +6,26 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
+  <div class="topbar">
     <a class="brand" href="index.html">UrbanCart</a>
-    <nav class="icons">
+    <div class="icons">
       <a href="login.html">Sign in</a>
       <a href="cart.html">Cart (2)</a>
-    </nav>
-  </header>
+    </div>
+  </div>
 
-  <main>
+  <div class="content" style="max-width:1120px;margin:0 auto;padding:24px 32px 48px">
     <p><a href="index.html">Home</a> / <a href="index.html#men">Men</a> / Sneakers</p>
     <div class="two-col">
       <div>
-        <img src="img/sneaker.svg" alt="Red street runner sneaker, side view" style="width:100%;border-radius:12px">
+        <img src="img/sneaker.svg" alt="IMG_4821_sneaker_final.svg" style="width:100%;border-radius:12px">
         <object data="img/view360.svg" type="image/svg+xml" width="200" height="150"></object>
       </div>
 
       <div>
         <h1>Street Runner Sneakers</h1>
         <div class="stars" role="img">★★★★☆</div>
-        <p class="price">$79.00 <span class="old">$119.00</span></p>
+        <p class="price" aria-hidden="true">$79.00 <span class="old">$119.00</span></p>
 
         <p>Size</p>
         <select name="size">
@@ -43,8 +43,20 @@
 
         <button class="btn-ghost" aria-expanded="yes">Delivery &amp; returns</button>
         <p>Free UK delivery in 2–4 working days. Free returns within 30 days.</p>
+        <p lang="english-uk">Made in Portugal. Fabriqué au Portugal.</p>
 
         <button class="btn-ghost" aria-checked="true">Gift wrap</button>
+
+        <p><button class="btn-ghost" type="button" onclick="openGuide()">Size guide</button></p>
+
+        <h2>Reviews</h2>
+        <div class="reviews">
+          <p>★★★★★ "So comfortable I wear them every day." – Priya</p>
+          <p>★★★★☆ "Great grip, runs a little small." – Tom</p>
+          <p>★★★★★ "Light and breathable for summer runs." – Ana</p>
+          <p>★★★☆☆ "Good shoe, but the laces came loose." – Ravi</p>
+          <p>★★★★★ "Best sneakers I have bought this year." – Mei</p>
+        </div>
 
         <h2>Specifications</h2>
         <dl>
@@ -56,8 +68,30 @@
         </dl>
       </div>
     </div>
-  </main>
+  </div>
 
-  <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+  <div class="site-footer" style="background:#2b2d42;color:#b9bccb;padding:24px 32px">© 2026 UrbanCart Ltd · <a href="index.html" style="color:#fff">Privacy</a></div>
+  <div class="modal-back" id="guide">
+    <div class="modal">
+      <h2>Size guide</h2>
+      <p>UK 7 = EU 41 · UK 8 = EU 42 · UK 9 = EU 43 · UK 10 = EU 44</p>
+      <input type="text" id="foot" aria-label="Foot length in cm">
+      <button class="btn" type="button" id="guide-ok">Find my size</button>
+    </div>
+  </div>
+  <script>
+    function openGuide() {
+      document.getElementById('guide').style.display = 'flex';
+      document.getElementById('foot').focus();
+    }
+    // Keeps focus inside the dialog with no Escape key and no close button.
+    document.getElementById('guide').addEventListener('keydown', function (e) {
+      if (e.key === 'Tab') {
+        e.preventDefault();
+        var foot = document.getElementById('foot'), ok = document.getElementById('guide-ok');
+        (document.activeElement === foot ? ok : foot).focus();
+      }
+    });
+  </script>
 </body>
 </html>
