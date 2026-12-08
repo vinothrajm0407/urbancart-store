@@ -43,3 +43,7 @@ th, td { text-align: left; padding: 12px; border-bottom: 1px solid #e5e5ea; }
 .check { display: inline-block; width: 18px; height: 18px; border: 2px solid #2b2d42; border-radius: 3px; vertical-align: middle; cursor: pointer; }
 .coupon { display: inline-block; min-width: 180px; border: 1px solid #c9c9d1; border-radius: 6px; padding: 8px; background: #fff; }
 .muted-btn { background: #f0f0f0; color: #b5b5b5; }
+.login-error { color: #b42318; background: #fdecea; border-radius: 6px; padding: 8px 10px; }
+.demo-hint { font-size: 13px; color: #555; background: #f3f4f6; border-radius: 6px; padding: 8px 10px; }
+.avatar { width: 64px; height: 64px; border-radius: 50%; background: #e4572e; }
+.since { color: #bdbdbd; font-size: 13px; }

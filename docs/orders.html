@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My orders – UrbanCart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="auth.js"></script>
+  <script>UrbanAuth.require();</script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">UrbanCart</a>
+    <nav class="icons">
+      <a href="account.html">My account</a>
+      <a href="#" onclick="UrbanAuth.signOut(); return false;">Sign out</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My orders</h1>
+    <table>
+      <tr><th>Item</th><th>Order</th><th>Status</th><th>Total</th><th></th></tr>
+      <tr>
+        <td><img src="img/watch.svg" width="56" height="42"> Classic Gold Watch</td>
+        <td>#UC-10482</td>
+        <td><span class="since">Delivered 2 Dec</span></td>
+        <td>$149.00</td>
+        <td><a href="product.html"><span aria-hidden="true">›</span></a></td>
+      </tr>
+      <tr>
+        <td><img src="img/headphones.svg" width="56" height="42"> Studio Wireless Headphones</td>
+        <td>#UC-10371</td>
+        <td><span class="since">Delivered 18 Nov</span></td>
+        <td>$99.00</td>
+        <td><a href="product.html"><span aria-hidden="true">›</span></a></td>
+      </tr>
+    </table>
+
+    <h2>Track a parcel</h2>
+    <form class="form" action="orders.html" onsubmit="return false">
+      <input type="text" name="tracking">
+      <button class="btn" type="submit">Track</button>
+    </form>
+  </main>
+
+  <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+</body>
+</html>

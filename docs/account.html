@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account – UrbanCart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="auth.js"></script>
+  <script>UrbanAuth.require();</script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">UrbanCart</a>
+    <nav class="icons">
+      <a href="orders.html">My orders</a>
+      <a href="#" onclick="UrbanAuth.signOut(); return false;">Sign out</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My account</h1>
+    <div class="card" style="display:flex;gap:16px;align-items:center;max-width:520px">
+      <img class="avatar" src="img/hero.svg">
+      <div>
+        <h2 id="who" style="margin:0">Welcome back</h2>
+        <p class="since">Member since March 2024 · Gold member</p>
+      </div>
+    </div>
+
+    <h2>Delivery address</h2>
+    <form class="form" action="account.html" onsubmit="return false">
+      <p>Full name</p>
+      <input type="text" name="fullname" value="Alex Morgan">
+      <p>Address line 1</p>
+      <input type="text" name="address1" value="221 King Street">
+      <p>Postcode</p>
+      <input type="text" name="postcode" value="EC1A 1BB">
+      <button class="btn" type="submit">Save address</button>
+    </form>
+
+    <p><a href="orders.html">View my orders</a></p>
+  </main>
+
+  <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+  <script>
+    var u = UrbanAuth.user();
+    if (u) document.getElementById('who').textContent = 'Welcome back, ' + u.name;
+  </script>
+</body>
+</html>

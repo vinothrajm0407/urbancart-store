@@ -13,12 +13,14 @@
 
   <main>
     <h1>Sign in to your account</h1>
-    <form class="form" action="index.html">
+    <form class="form" id="login-form" action="account.html">
       <p>Email address</p>
       <input type="email" name="email" autocomplete="emailaddress">
 
       <p>Password</p>
       <input type="password" name="password" autocomplete="current-password">
+
+      <p class="login-error" id="login-error" hidden>Incorrect email or password.</p>
 
       <button class="btn" type="submit">Sign in</button>
 
@@ -29,9 +31,23 @@
         <button class="btn-ghost" type="button">Need help? <a href="index.html#help">Forgot password</a></button>
       </p>
       <p>New to UrbanCart? <a href="login.html#register">Create an account</a></p>
+      <p class="demo-hint">Demo account: demo@urbancart.shop / Demo@1234</p>
     </form>
   </main>
 
   <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+  <script src="auth.js"></script>
+  <script>
+    document.getElementById('login-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = this.email.value.trim().toLowerCase(), pass = this.password.value;
+      if (UrbanAuth.signIn(email, pass)) {
+        var next = new URLSearchParams(location.search).get('next');
+        location.href = next && /^[\w-]+\.html$/.test(next) ? next : 'account.html';
+      } else {
+        document.getElementById('login-error').hidden = false;
+      }
+    });
+  </script>
 </body>
 </html>

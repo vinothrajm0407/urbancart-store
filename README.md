@@ -71,3 +71,15 @@ These are found three ways:
 | S9 | Screen reader | Manual | Price is hidden from screen readers (`aria-hidden="true"`) | product.html |
 | S10 | Screen reader | Manual | Order total uses `aria-label` on a plain `<div>`, which screen readers ignore | cart.html |
 | S11 | Screen reader | Manual | Checkout errors are shown only as a red border and are never announced | checkout.html |
+
+## Demo login
+
+| | |
+|---|---|
+| Sign-in page | https://vinothrajm0407.github.io/urbancart-store/login.html |
+| Email | `demo@urbancart.shop` |
+| Password | `Demo@1234` |
+
+**My account** (`account.html`) and **My orders** (`orders.html`) are behind the login. Signed-out visitors are sent to the sign-in page. Sign-in runs in the browser only (`docs/auth.js`): there is no server and nothing is sent anywhere.
+
+Problems behind the login: images with no alt text, form fields with no label, a link with no name, and faint text.
