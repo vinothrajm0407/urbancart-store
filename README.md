@@ -80,6 +80,39 @@ These are found three ways:
 | Email | `demo@urbancart.shop` |
 | Password | `Demo@1234` |
 
-**My account** (`account.html`) and **My orders** (`orders.html`) are behind the login. Signed-out visitors are sent to the sign-in page. Sign-in runs in the browser only (`docs/auth.js`): there is no server and nothing is sent anywhere.
+Behind the login: **Checkout**, **My account**, **My orders**, **Order details**, **Wishlist** and **Order confirmation**.
+Opening any of them directly (for example pasting the link into Chrome) shows the sign-in page first, then lands on the page you asked for. Signed-out visitors are sent to the sign-in page. Sign-in runs in the browser only (`docs/auth.js`): there is no server and nothing is sent anywhere.
 
 Problems behind the login: images with no alt text, form fields with no label, a link with no name, and faint text.
+
+## Site map
+
+| Page | Login needed | Path |
+|---|---|---|
+| Home | No | `index.html` |
+| Shop all | No | `shop.html` |
+| Product | No | `product.html` |
+| Help and FAQ | No | `help.html` |
+| Cart | No | `cart.html` |
+| Sign in | No | `login.html` |
+| Create account | No | `register.html` |
+| Checkout | **Yes** | `checkout.html` |
+| Order confirmation | **Yes** | `order-confirmation.html` |
+| My account | **Yes** | `account.html` |
+| My orders | **Yes** | `orders.html` |
+| Order details | **Yes** | `order-details.html` |
+| Wishlist | **Yes** | `wishlist.html` |
+
+## More problems (new pages)
+
+| Rule | Problem | Page |
+|---|---|---|
+| `marquee` | Scrolling sale banner that can't be paused | shop.html |
+| `aria-toggle-field-name` | On/off switches with no name | shop.html, register.html |
+| `aria-tooltip-name` | Colour swatch tooltips with no text | shop.html |
+| `avoid-inline-spacing` | Text spacing locked with `!important` | shop.html |
+| `summary-name` | FAQ question with no text | help.html |
+| `area-alt` | Store map area with no alt text | help.html |
+| `aria-meter-name` | Password strength bar with no name | register.html |
+| `aria-progressbar-name` | Delivery progress bar with no name | order-details.html |
+| `meta-refresh` | Page moves to another page after 45 seconds | order-confirmation.html |

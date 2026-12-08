@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create an account – UrbanCart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">UrbanCart</a>
+  </header>
+
+  <main>
+    <h1>Create an account</h1>
+    <form class="form" action="login.html" onsubmit="location.href='login.html'; return false">
+      <label for="first">First name</label>
+      <input id="first" name="given-name" autocomplete="firstname">
+
+      <label for="mail">Email</label>
+      <input id="mail" type="email" name="email" autocomplete="email">
+
+      <label for="pw">Password</label>
+      <input id="pw" type="password" name="new-password" autocomplete="new-password">
+      <div class="meter" role="meter" aria-valuenow="2" aria-valuemin="0" aria-valuemax="4"><span style="width:50%"></span></div>
+      <p class="since">Use 8 or more characters with a number.</p>
+
+      <p>Send me offers by email <span class="switch" role="switch" aria-checked="true" tabindex="0"></span></p>
+
+      <button class="btn" type="submit">Create account</button>
+      <p>Already have an account? <a href="login.html">Sign in</a></p>
+    </form>
+  </main>
+
+  <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+</body>
+</html>

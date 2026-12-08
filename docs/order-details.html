@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order #UC-10482 – UrbanCart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="auth.js"></script>
+  <script>UrbanAuth.require();</script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">UrbanCart</a>
+    <nav class="icons">
+      <a href="orders.html">My orders</a>
+      <a href="#" onclick="UrbanAuth.signOut(); return false;">Sign out</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Order #UC-10482</h1>
+    <p>Placed on 28 Nov 2026 · Delivered 2 Dec 2026</p>
+
+    <h2>Delivery progress</h2>
+    <div class="progress" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><span style="width:100%"></span></div>
+
+    <h2>Items</h2>
+    <table>
+      <tr><th>Item</th><th>Price</th><th>Gift message</th></tr>
+      <tr><td>Classic Gold Watch</td><td>$149.00</td></tr>
+    </table>
+
+    <h2>Need help with this order?</h2>
+    <p><a href="help.html">Return an item</a> · <a href="orders.html">Back to my orders</a></p>
+  </main>
+
+  <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+</body>
+</html>
