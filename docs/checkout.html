@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout – UrbanCart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">UrbanCart</a>
+  </header>
+
+  <main>
+    <h1>Checkout</h1>
+    <div class="two-col">
+      <form class="form" action="index.html">
+        <h2>Add a card</h2>
+        <p>
+          <img src="img/visa.svg" width="60" height="40">
+          <img src="img/mastercard.svg" width="60" height="40">
+        </p>
+
+        <label for="card-name">Name on card</label>
+        <input id="card-name" name="cc-name" autocomplete="cc-name">
+
+        <p>Card number</p>
+        <input name="cc-number" inputmode="numeric" autocomplete="cc-number">
+
+        <p>Expiry</p>
+        <select name="cc-exp-month">
+          <option>MM</option>
+          <option>01</option><option>02</option><option>03</option><option>04</option>
+          <option>05</option><option>06</option><option>07</option><option>08</option>
+          <option>09</option><option>10</option><option>11</option><option>12</option>
+        </select>
+
+        <label for="cvc">Security code (CVC)</label>
+        <input id="cvc" name="cc-csc" inputmode="numeric" autocomplete="cvc-code">
+
+        <input type="submit" class="btn" value="">
+        <p><button class="btn muted-btn" type="button">Pay later with Klarna</button></p>
+      </form>
+
+      <div>
+        <h2>Order summary</h2>
+        <table>
+          <tr><th id="item">Item</th><th id="qty">Qty</th><th id="cost">Price</th></tr>
+          <tr><td headers="item">Street Runner Sneakers</td><td headers="qty">1</td><td headers="price">$79.00</td></tr>
+          <tr><td headers="item">Classic Gold Watch</td><td headers="qty">1</td><td headers="price">$149.00</td></tr>
+          <tr><td headers="item">Total</td><td></td><td headers="price"><strong>$228.00</strong></td></tr>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 UrbanCart Ltd · <a href="index.html">Privacy</a></footer>
+</body>
+</html>
