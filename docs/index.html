@@ -9,7 +9,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="index.html">
-      <svg role="img" width="28" height="28" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11l2-8H7" fill="none" stroke="#ffd166" stroke-width="2.4"/><circle cx="9" cy="19" r="1.8" fill="#ffd166"/><circle cx="17" cy="19" r="1.8" fill="#ffd166"/></svg>
+      <svg id="urbancart-logo" role="img" width="28" height="28" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11l2-8H7" fill="none" stroke="#ffd166" stroke-width="2.4"/><circle cx="9" cy="19" r="1.8" fill="#ffd166"/><circle cx="17" cy="19" r="1.8" fill="#ffd166"/></svg>
       UrbanCart
     </a>
     <form class="search" action="index.html">
@@ -20,7 +20,7 @@
       <a href="help.html">Help</a>
       <a href="wishlist.html">Wishlist</a>
       <a href="account.html">My account</a>
-      <a href="cart.html"><span class="cart-icon" aria-hidden="true">🛒</span></a>
+      <a href="cart.html"><svg class="cart-svg" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11l2-8H7" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="9" cy="19" r="1.6" fill="#fff"/><circle cx="17" cy="19" r="1.6" fill="#fff"/></svg></a>
     </nav>
   </header>
 
@@ -40,14 +40,22 @@
 
   <main>
     <section class="hero">
-      <img src="img/hero.svg">
+      <img src="img/winter-sale-banner.svg">
       <p class="promo">Free delivery on orders over $50. Use code WINTER40 at checkout.</p>
     </section>
 
     <h2>Trending now</h2>
+    <div class="sortbar">
+      <select id="sort-by" name="sort">
+        <option>Featured</option>
+        <option>Price: low to high</option>
+        <option>Price: high to low</option>
+        <option>Newest</option>
+      </select>
+    </div>
     <div class="grid">
       <div class="card">
-        <a href="product.html"><img src="img/sneaker.svg"></a>
+        <a href="product.html" aria-label="Street Runner Sneakers"><img src="img/street-runner-sneakers.svg"></a>
         <h3>Street Runner Sneakers</h3>
         <p class="price">$79.00 <span class="old">$119.00</span></p>
         <div class="quick" onclick="addToBag()">+ Add to bag</div>
@@ -63,6 +71,7 @@
       <div class="card">
         <a href="product.html"><img src="img/headphones.svg" alt="Purple over-ear headphones"></a>
         <h3>Studio Wireless Headphones</h3>
+        <button id="add-to-wishlist" class="wish-btn" type="button"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z" fill="#e63946"/></svg></button>
         <p class="price">$99.00 <span class="old">$129.00</span></p>
       </div>
       <div class="card">
@@ -73,11 +82,17 @@
     </div>
 
     <h2>Watch our winter collection</h2>
-    <iframe src="promo.html" width="560" height="140" style="border:0"></iframe>
+    <iframe src="winter-collection.html" width="560" height="140" style="border:0"></iframe>
+
+    <h2>Get our newsletter</h2>
+    <form class="signup" action="index.html">
+      <input type="email" id="newsletter-email" name="email">
+      <button type="submit">Subscribe</button>
+    </form>
 
     <h2>Follow us</h2>
     <p>
-      <button class="tiny" aria-label="Instagram">IG</button><button class="tiny" aria-label="Facebook">FB</button><button class="tiny" aria-label="X">X</button><button class="tiny" aria-label="YouTube">YT</button>
+      <button class="tiny" aria-label="Instagram">IG</button><button class="tiny" aria-label="Facebook">FB</button><button class="tiny" aria-label="TikTok">TT</button><button class="tiny" aria-label="YouTube">YT</button>
     </p>
   </main>
 

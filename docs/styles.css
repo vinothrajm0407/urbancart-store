@@ -30,7 +30,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 24px 32px 48px; }
 .btn { background: #e4572e; color: #fff; border: 0; border-radius: 6px; padding: 11px 18px; font-weight: 700; cursor: pointer; }
 .btn-ghost { background: none; border: 1px solid #c9c9d1; border-radius: 6px; padding: 8px 12px; cursor: pointer; }
 .icon-btn { background: none; border: 1px solid #c9c9d1; border-radius: 50%; width: 40px; height: 40px; cursor: pointer; }
-.tiny { width: 16px; height: 16px; padding: 0; margin: 0 1px; border: 0; border-radius: 3px; background: #2b2d42; color: #fff; font-size: 9px; cursor: pointer; }
+.tiny { width: 28px; height: 28px; padding: 0; margin: 0 1px; border: 0; border-radius: 3px; background: #2b2d42; color: #fff; font-size: 11px; cursor: pointer; }
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .form { background: #fff; border: 1px solid #e5e5ea; border-radius: 10px; padding: 28px; max-width: 420px; }
 .form input, .form select { display: block; width: 100%; padding: 10px; margin: 6px 0 14px; border: 1px solid #c9c9d1; border-radius: 6px; font-size: 15px; }
@@ -53,3 +53,10 @@ th, td { text-align: left; padding: 12px; border-bottom: 1px solid #e5e5ea; }
 .swatch { display: inline-block; width: 22px; height: 22px; border-radius: 50%; margin-right: 6px; border: 2px solid #fff; box-shadow: 0 0 0 1px #c9c9d1; }
 .meter, .progress { height: 8px; background: #e5e5ea; border-radius: 4px; overflow: hidden; margin: 4px 0 10px; }
 .meter span, .progress span { display: block; height: 100%; background: #2f7d4f; }
+
+.sortbar { margin: 0 0 12px; }
+.sortbar select { padding: 6px 10px; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+.wish-btn { background: none; border: 0; padding: 4px; cursor: pointer; }
+.signup { display: flex; gap: 8px; max-width: 420px; }
+.signup input { flex: 1; padding: 8px 10px; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+.signup button { padding: 8px 16px; border: 0; border-radius: 6px; background: #2b2d42; color: #fff; font: inherit; cursor: pointer; }
