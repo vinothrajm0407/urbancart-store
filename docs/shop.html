@@ -17,7 +17,7 @@
     </nav>
   </header>
 
-  <marquee class="ticker">Flash sale! Extra 20% off sneakers today only · Free returns on every order · New winter jackets just landed</marquee>
+  <div class="ticker" role="region" aria-label="Announcements">Flash sale! Extra 20% off sneakers today only · Free returns on every order · New winter jackets just landed</div>
 
   <main>
     <h1>Shop all products</h1>
@@ -26,20 +26,20 @@
     <div class="two-col" style="grid-template-columns:220px 1fr">
       <aside>
         <h2>Filter</h2>
-        <p>In stock only <span class="switch" role="switch" aria-checked="false" tabindex="0"></span></p>
-        <p>On sale <span class="switch" role="switch" aria-checked="true" tabindex="0"></span></p>
+        <p>In stock only <span class="switch" role="switch" aria-checked="false" tabindex="0" aria-label="In stock only"></span></p>
+        <p>On sale <span class="switch" role="switch" aria-checked="true" tabindex="0" aria-label="On sale"></span></p>
 
         <h3>Colour</h3>
         <p>
-          <span class="swatch" style="background:#e4572e" role="tooltip"></span>
-          <span class="swatch" style="background:#2b2d42" role="tooltip"></span>
-          <span class="swatch" style="background:#2f7d4f" role="tooltip"></span>
+          <span class="swatch" style="background:#e4572e" role="tooltip" aria-label="Red"></span>
+          <span class="swatch" style="background:#2b2d42" role="tooltip" aria-label="Dark Blue"></span>
+          <span class="swatch" style="background:#2f7d4f" role="tooltip" aria-label="Green"></span>
         </p>
       </aside>
 
       <div class="grid">
         <div class="card">
-          <a href="product.html"><img src="img/sneaker.svg" alt="Red street runner sneaker"></a>
+          <a href="product.html" aria-label="Product"><img src="img/sneaker.svg" alt="Red street runner sneaker"></a>
           <h3>Street Runner Sneakers</h3>
           <p class="price">$79.00</p>
         </div>
@@ -49,19 +49,19 @@
           <p class="price">$149.00</p>
         </div>
         <div class="card">
-          <a href="product.html"><img src="img/headphones.svg"></a>
+          <a href="product.html"><img src="img/headphones.svg" alt="Headphones"></a>
           <h3>Studio Wireless Headphones</h3>
           <p class="price">$99.00</p>
         </div>
         <div class="card">
-          <a href="product.html"><img src="img/backpack.svg"></a>
+          <a href="product.html"><img src="img/backpack.svg" alt="Backpack"></a>
           <h3>City Commuter Backpack</h3>
           <p class="price">$59.00</p>
         </div>
       </div>
     </div>
 
-    <p style="letter-spacing: 1px !important; word-spacing: 2px !important;">Showing 4 of 128 products.</p>
+    <p>Showing 4 of 128 products.</p>
   </main>
 
   <footer>© 2026 UrbanCart Ltd · <a href="help.html">Help</a> · <a href="index.html">Privacy</a></footer>
